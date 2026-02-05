@@ -18,8 +18,8 @@ warnings.filterwarnings("ignore", category=DeprecationWarning)
 if sys.platform == 'win32':
     asyncio.set_event_loop_policy(asyncio.WindowsSelectorEventLoopPolicy())
 
-API_TOKEN = '8595925071:AAFn24V7n3bJdNKbotbG9ySgxf_LZrBMhQE'
-ADMIN_ID = 1499588586
+API_TOKEN = ' ' #ur bot token
+ADMIN_ID =   #ur id
 
 QUIZ_DATA = [
     {
